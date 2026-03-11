@@ -1,0 +1,47 @@
+# Private config directories
+private-configs/
+
+# Reference folders
+cloudnativepg-helm-reference/
+ess-helm-reference/
+forgejo-reference/
+mediawiki-reference/
+netbird-reference/
+nextcloud-all-in-one-reference/
+pangolin-reference/
+victoria-metrics-helm-reference/
+haproxy-reference/
+rhel-server/cis-benchmarks/
+debian-server/cis-benchmarks/
+
+# CIS benchmark PDFs
+CIS_*.pdf
+cis-*.pdf
+cis_*.pdf
+
+# Secrets and credentials
+*.secret
+*.secrets
+*.key
+*.pem
+*.p12
+*.pfx
+*.env
+*.env.*
+!*.env.example
+!*.env.sample
+.env
+secret.*
+secrets.*
+*_secret
+*_secrets
+*-secret
+*-secrets
+
+# Test files (local/scratch)
+*.test.local.*
+*.spec.local.*
+test-local/
+tests-local/
+scratch/
+sandbox/
